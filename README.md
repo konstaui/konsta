@@ -15,6 +15,16 @@ Konsta UI - Pixel perfect mobile UI components built with Tailwind CSS with iOS 
       </a>
     </td>
     <td align="center" valign="middle">
+      <a href="https://mga-casino-utan-svensk-licens.se/betalningsmetoder/revolut/" target="_blank">
+        <img src="https://cdn.sponsors.nolimits4web.com/qkd79ZtWJ6t9b6fVh9ZZ/wUL8GUgTEJ8AWCcWF2NG/a3f83fff2206abba.png" alt="Revolut Casino" width="160">
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://viewsnapstories.com/" target="_blank">
+        <img src="https://konstaui.com/images/sponsors/viewsnapstories.png" alt="ViewSnapStories" width="160">
+      </a>
+    </td>
+    <td align="center" valign="middle">
       <a href="https://vladvsgolf.com/" target="_blank">
         <img src="https://konstaui.com/images/sponsors/vladvsgolf.svg" alt="Vlad vs Golf" width="160">
       </a>
@@ -25,13 +35,8 @@ Konsta UI - Pixel perfect mobile UI components built with Tailwind CSS with iOS 
       </a>
     </td>
     <td align="center" valign="middle">
-      <a href="https://prime-digital.ca/seo-canada/" target="_blank">
-        <img src="https://cdn.sponsors.nolimits4web.com/1E9ELxtpPRvHQHUMUXqW/344WbcksDQNHn5jJxozF/7b24bec557d3dd9a.png" alt="Local SEO Canada" width="160">
-      </a>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://headshot.ltd" target="_blank">
-        <img src="https://cdn.sponsors.nolimits4web.com/JnLwciPllpHMcuYenhhG/mCthn2gwm65EEoMd9yZS/e3afa0f9c25ebc79.png" alt="headshot.ltd" width="160">
+      <a href="https://prime-digital.ca/best-sites-to-buy-instagram-followers-canada/" target="_blank">
+        <img src="https://cdn.sponsors.nolimits4web.com/1E9ELxtpPRvHQHUMUXqW/344WbcksDQNHn5jJxozF/7b24bec557d3dd9a.png" alt="Buy Instagram followers Canada" width="160">
       </a>
     </td>
     <td align="center" valign="middle">
@@ -44,16 +49,11 @@ Konsta UI - Pixel perfect mobile UI components built with Tailwind CSS with iOS 
         <img src="https://cdn.sponsors.nolimits4web.com/sm02J44cATxUuyBCMATS/QLWPUy4BnhSJzMwwU1Cd/aaf341e68d3ab882.svg" alt="fun88" width="160">
       </a>
     </td>
-    <td align="center" valign="middle">
-      <a href="https://www.jbo579.com/th/" target="_blank">
-        <img src="https://cdn.sponsors.nolimits4web.com/sm02J44cATxUuyBCMATS/mvoaoFi3V83RO6BdgPp7/ff82cb5d7a05fad7.png" alt="jbo" width="160">
-      </a>
-    </td>
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <a href="https://www.liceodiazce.it/" target="_blank">
-        <img src="https://konstaui.com/images/sponsors/siti-non-aams-sicuri-789de77a.png" alt="siti non aams sicuri" width="160">
+      <a href="https://www.jbo675.com/th/" target="_blank">
+        <img src="https://cdn.sponsors.nolimits4web.com/sm02J44cATxUuyBCMATS/mvoaoFi3V83RO6BdgPp7/ff82cb5d7a05fad7.png" alt="jbo" width="160">
       </a>
     </td>
     <td align="center" valign="middle">
@@ -67,18 +67,8 @@ Konsta UI - Pixel perfect mobile UI components built with Tailwind CSS with iOS 
       </a>
     </td>
     <td align="center" valign="middle">
-      <a href="https://www.kaliteraonlinecasino.eu.com/" target="_blank">
-        <img src="https://konstaui.com/images/sponsors/online-greek-casino.png" alt="online greek casino" width="160">
-      </a>
-    </td>
-    <td align="center" valign="middle">
       <a href="https://pl.topkasynoonline.com/" target="_blank">
         <img src="https://konstaui.com/images/sponsors/topkasynoonline-pl.png" alt="TopKasynoOnline PL" width="160">
-      </a>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://www.jazzonline.gr/" target="_blank">
-        <img src="https://konstaui.com/images/sponsors/kalytera-online-casino-stin-ellada.png" alt="καλύτερα online casino στην ελλάδα" width="160">
       </a>
     </td>
     <td align="center" valign="middle">
@@ -91,8 +81,6 @@ Konsta UI - Pixel perfect mobile UI components built with Tailwind CSS with iOS 
         <img src="https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/kS5UoBmFcVj2dGy6LpAi/e0acafa1c64329c7.png" alt="Play 2048" width="160">
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="middle">
       <a href="https://transcript.you" target="_blank">
         <img src="https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/kS5UoBmFcVj2dGy6LpAi/8f6dbae4c07fd353.png" alt="Transcribe Youtube Videos" width="160">
@@ -103,6 +91,8 @@ Konsta UI - Pixel perfect mobile UI components built with Tailwind CSS with iOS 
         <img src="https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/kS5UoBmFcVj2dGy6LpAi/73e48dc1f143adc1.png" alt="Calculator" width="160">
       </a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="middle">
       <a href="https://time.now" target="_blank">
         <img src="https://cdn.sponsors.nolimits4web.com/JlGRn0kkP4bf4P4uSXa0/ymxqzGnDmxMONPAYfO0a/c87e4c5943987199.png" alt="Time Now" width="160">
@@ -111,16 +101,6 @@ Konsta UI - Pixel perfect mobile UI components built with Tailwind CSS with iOS 
     <td align="center" valign="middle">
       <a href="https://bestforandroid.com/android-dev-learning-resources/" target="_blank">
         <img src="https://cdn.sponsors.nolimits4web.com/V1yjidY577Sl9rakPb9P/0QZur89RHhAGHCZ4rlpc/6bfe9ac0d4548459.png" alt="Learn android development" width="160">
-      </a>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://au.trustpilot.com/review/aussiepokies.net" target="_blank">
-        <img src="https://konstaui.com/images/sponsors/online-pokies-au.png" alt="Best Online Pokies in Australia" width="160">
-      </a>
-    </td>
-    <td align="center" valign="middle">
-      <a href="https://au.trustpilot.com/review/bestpayidpokies.net" target="_blank">
-        <img src="https://konstaui.com/images/sponsors/bestpayidpokies.png" alt="PayID Pokies" width="160">
       </a>
     </td>
     <td align="center" valign="middle">
@@ -133,17 +113,11 @@ Konsta UI - Pixel perfect mobile UI components built with Tailwind CSS with iOS 
         <img src="https://konstaui.com/images/sponsors/seo-for-igaming-sites.png" alt="SEO for igaming sites" width="160">
       </a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="middle">
       <a href="https://leofame.com/" target="_blank">
         <img src="https://konstaui.com/images/sponsors/leofame.png" alt="Buy Instagram Followers & Likes" width="160">
       </a>
     </td>
-    <td align="center" valign="middle"></td>
-    <td align="center" valign="middle"></td>
-    <td align="center" valign="middle"></td>
-    <td align="center" valign="middle"></td>
     <td align="center" valign="middle"></td>
     <td align="center" valign="middle"></td>
     <td align="center" valign="middle"></td>
